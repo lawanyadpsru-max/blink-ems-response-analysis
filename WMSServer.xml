@@ -1,0 +1,2184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WMS_Capabilities version="1.3.0"
+  xmlns="http://www.opengis.net/wms"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:esri_wms="http://www.esri.com/wms"
+  xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.esri.com/wms https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?version=1.3.0%26service=WMS%26request=GetSchemaExtension">
+  <Service>
+    <Name><![CDATA[WMS]]></Name>
+    <Title>WMS</Title>
+    <Abstract>WMS</Abstract>
+    <KeywordList><Keyword><![CDATA[]]></Keyword></KeywordList>
+    <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?"/>
+    <ContactInformation>
+      <ContactPersonPrimary>
+        <ContactPerson><![CDATA[]]></ContactPerson>
+        <ContactOrganization><![CDATA[]]></ContactOrganization>
+      </ContactPersonPrimary>
+      <ContactPosition><![CDATA[]]></ContactPosition>
+      <ContactAddress>
+        <AddressType><![CDATA[]]></AddressType>
+        <Address><![CDATA[]]></Address>
+        <City><![CDATA[]]></City>
+        <StateOrProvince><![CDATA[]]></StateOrProvince>
+        <PostCode><![CDATA[]]></PostCode>
+        <Country><![CDATA[]]></Country>
+      </ContactAddress>
+      <ContactVoiceTelephone><![CDATA[]]></ContactVoiceTelephone>
+      <ContactFacsimileTelephone><![CDATA[]]></ContactFacsimileTelephone>
+      <ContactElectronicMailAddress><![CDATA[]]></ContactElectronicMailAddress>
+    </ContactInformation>
+    <Fees><![CDATA[]]></Fees>
+    <AccessConstraints><![CDATA[]]></AccessConstraints>
+    <MaxWidth>4096</MaxWidth>
+    <MaxHeight>4096</MaxHeight>
+  </Service>
+  <Capability>
+    <Request>
+      <GetCapabilities>
+        <Format>application/vnd.ogc.wms_xml</Format>
+        <Format>text/xml</Format>
+        <DCPType>
+          <HTTP><Get><OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?"/></Get></HTTP>
+        </DCPType>
+      </GetCapabilities>
+      <GetMap>
+        <Format>image/bmp</Format>
+        <Format>image/jpeg</Format>
+        <Format>image/tiff</Format>
+        <Format>image/png</Format>
+        <Format>image/png8</Format>
+        <Format>image/png24</Format>
+        <Format>image/png32</Format>
+        <Format>image/gif</Format>
+        <Format>image/svg+xml</Format>
+        <DCPType>
+          <HTTP><Get><OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?"/></Get></HTTP>
+        </DCPType>
+      </GetMap>
+      <GetFeatureInfo>
+        <Format>application/vnd.esri.wms_raw_xml</Format>
+        <Format>application/vnd.esri.wms_featureinfo_xml</Format>
+        <Format>application/vnd.ogc.wms_xml</Format>
+        <Format>application/geo+json</Format>
+        <Format>text/xml</Format>
+        <Format>text/html</Format>
+        <Format>text/plain</Format>
+        <DCPType>
+          <HTTP><Get><OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?"/></Get></HTTP>
+        </DCPType>
+      </GetFeatureInfo>
+      <esri_wms:GetStyles>
+        <Format>application/vnd.ogc.sld+xml</Format>
+        <DCPType>
+          <HTTP><Get><OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?"/></Get></HTTP>
+        </DCPType>
+      </esri_wms:GetStyles>
+    </Request>
+    <Exception>
+      <Format>application/vnd.ogc.se_xml</Format>
+      <Format>application/vnd.ogc.se_inimage</Format>
+      <Format>application/vnd.ogc.se_blank</Format>
+      <Format>text/xml</Format>
+      <Format>XML</Format>
+    </Exception>
+    <Layer>
+      <Title><![CDATA[Layers]]></Title>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>30.000000</westBoundLongitude><eastBoundLongitude>120.000000</eastBoundLongitude><southBoundLatitude>-89.000000</southBoundLatitude><northBoundLatitude>89.000000</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="30.000000" miny="-89.000000" maxx="120.000000" maxy="89.000000"/>
+<BoundingBox CRS="EPSG:4326" minx="-89.000000" miny="30.000000" maxx="89.000000" maxy="120.000000"/>
+<BoundingBox CRS="EPSG:3857" minx="3339584.723798" miny="-30240971.958386" maxx="13358338.895193" maxy="30240971.958386"/>
+<BoundingBox CRS="EPSG:102100" minx="3339584.723798" miny="-30240971.958386" maxx="13358338.895193" maxy="30240971.958386"/>
+      <Layer queryable="1">
+        <Title><![CDATA[Medical Education]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.112683</westBoundLongitude><eastBoundLongitude>78.483810</eastBoundLongitude><southBoundLatitude>11.797453</southBoundLatitude><northBoundLatitude>18.265442</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.112683" miny="11.797453" maxx="78.483810" maxy="18.265442"/>
+<BoundingBox CRS="EPSG:4326" minx="11.797453" miny="74.112683" maxx="18.265442" maxy="78.483810"/>
+<BoundingBox CRS="EPSG:3857" minx="8250186.151666" miny="1322665.909374" maxx="8736777.751029" maxy="2068641.567778"/>
+<BoundingBox CRS="EPSG:102100" minx="8250186.151666" miny="1322665.909374" maxx="8736777.751029" maxy="2068641.567778"/>
+      <Layer queryable="1">
+        <Name>1</Name>
+        <Title><![CDATA[Specialty Hospital]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.998298</westBoundLongitude><eastBoundLongitude>77.628357</eastBoundLongitude><southBoundLatitude>12.917958</southBoundLatitude><northBoundLatitude>15.465034</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.998298" miny="12.917958" maxx="77.628357" maxy="15.465034"/>
+<BoundingBox CRS="EPSG:4326" minx="12.917958" miny="74.998298" maxx="15.465034" maxy="77.628357"/>
+<BoundingBox CRS="EPSG:3857" minx="8348772.310275" miny="1450360.711868" maxx="8641549.205589" maxy="1742852.628989"/>
+<BoundingBox CRS="EPSG:102100" minx="8348772.310275" miny="1450360.711868" maxx="8641549.205589" maxy="1742852.628989"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Specialty Hospital]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=1" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>2</Name>
+        <Title><![CDATA[Paramedical college]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.491342</westBoundLongitude><eastBoundLongitude>78.472968</eastBoundLongitude><southBoundLatitude>11.909845</southBoundLatitude><northBoundLatitude>18.265442</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.491342" miny="11.909845" maxx="78.472968" maxy="18.265442"/>
+<BoundingBox CRS="EPSG:4326" minx="11.909845" miny="74.491342" maxx="18.265442" maxy="78.472968"/>
+<BoundingBox CRS="EPSG:3857" minx="8292338.245673" miny="1335449.863431" maxx="8735570.796378" maxy="2068641.567648"/>
+<BoundingBox CRS="EPSG:102100" minx="8292338.245673" miny="1335449.863431" maxx="8735570.796378" maxy="2068641.567648"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Paramedical college]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=2" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>3</Name>
+        <Title><![CDATA[Nursing School]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.113701</westBoundLongitude><eastBoundLongitude>78.479824</eastBoundLongitude><southBoundLatitude>11.797658</southBoundLatitude><northBoundLatitude>18.063844</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.113701" miny="11.797658" maxx="78.479824" maxy="18.063844"/>
+<BoundingBox CRS="EPSG:4326" minx="11.797658" miny="74.113701" maxx="18.063844" maxy="78.479824"/>
+<BoundingBox CRS="EPSG:3857" minx="8250299.408883" miny="1322689.197651" maxx="8736334.099630" maxy="2045022.762353"/>
+<BoundingBox CRS="EPSG:102100" minx="8250299.408883" miny="1322689.197651" maxx="8736334.099630" maxy="2045022.762353"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Nursing School]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=3" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>4</Name>
+        <Title><![CDATA[Nursing College]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.297011</westBoundLongitude><eastBoundLongitude>78.385004</eastBoundLongitude><southBoundLatitude>11.798510</southBoundLatitude><northBoundLatitude>17.950314</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.297011" miny="11.798510" maxx="78.385004" maxy="17.950314"/>
+<BoundingBox CRS="EPSG:4326" minx="11.798510" miny="74.297011" maxx="17.950314" maxy="78.385004"/>
+<BoundingBox CRS="EPSG:3857" minx="8270705.456387" miny="1322786.122683" maxx="8725778.783222" maxy="2031733.736295"/>
+<BoundingBox CRS="EPSG:102100" minx="8270705.456387" miny="1322786.122683" maxx="8725778.783222" maxy="2031733.736295"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Nursing College]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=4" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>5</Name>
+        <Title><![CDATA[Medical College]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.116285</westBoundLongitude><eastBoundLongitude>78.313962</eastBoundLongitude><southBoundLatitude>11.914820</southBoundLatitude><northBoundLatitude>17.936562</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.116285" miny="11.914820" maxx="78.313962" maxy="17.936562"/>
+<BoundingBox CRS="EPSG:4326" minx="11.914820" miny="74.116285" maxx="17.936562" maxy="78.313962"/>
+<BoundingBox CRS="EPSG:3857" minx="8250587.074694" miny="1336015.911684" maxx="8717870.330712" maxy="2030124.565713"/>
+<BoundingBox CRS="EPSG:102100" minx="8250587.074694" miny="1336015.911684" maxx="8717870.330712" maxy="2030124.565713"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Medical College]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=5" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>6</Name>
+        <Title><![CDATA[Dental College]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.499780</westBoundLongitude><eastBoundLongitude>78.319145</eastBoundLongitude><southBoundLatitude>12.187929</southBoundLatitude><northBoundLatitude>17.947270</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.499780" miny="12.187929" maxx="78.319145" maxy="17.947270"/>
+<BoundingBox CRS="EPSG:4326" minx="12.187929" miny="74.499780" maxx="17.947270" maxy="78.319145"/>
+<BoundingBox CRS="EPSG:3857" minx="8293277.592824" miny="1367103.404431" maxx="8718447.342897" maxy="2031377.474508"/>
+<BoundingBox CRS="EPSG:102100" minx="8293277.592824" miny="1367103.404431" maxx="8718447.342897" maxy="2031377.474508"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Dental College]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=6" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      </Layer>
+      <Layer queryable="1">
+        <Title><![CDATA[Tuberculosis Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.113593</westBoundLongitude><eastBoundLongitude>78.577621</eastBoundLongitude><southBoundLatitude>11.789055</southBoundLatitude><northBoundLatitude>18.266230</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.113593" miny="11.789055" maxx="78.577621" maxy="18.266230"/>
+<BoundingBox CRS="EPSG:4326" minx="11.789055" miny="74.113593" maxx="18.266230" maxy="78.577621"/>
+<BoundingBox CRS="EPSG:3857" minx="8250287.429651" miny="1321710.866721" maxx="8747220.731759" maxy="2068733.926625"/>
+<BoundingBox CRS="EPSG:102100" minx="8250287.429651" miny="1321710.866721" maxx="8747220.731759" maxy="2068733.926625"/>
+      <Layer queryable="1">
+        <Name>8</Name>
+        <Title><![CDATA[Tuberculosis Unit]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115921</westBoundLongitude><eastBoundLongitude>78.477809</eastBoundLongitude><southBoundLatitude>11.790222</southBoundLatitude><northBoundLatitude>18.266230</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115921" miny="11.790222" maxx="78.477809" maxy="18.266230"/>
+<BoundingBox CRS="EPSG:4326" minx="11.790222" miny="74.115921" maxx="18.266230" maxy="78.477809"/>
+<BoundingBox CRS="EPSG:3857" minx="8250546.610984" miny="1321843.521312" maxx="8736109.758269" maxy="2068733.926533"/>
+<BoundingBox CRS="EPSG:102100" minx="8250546.610984" miny="1321843.521312" maxx="8736109.758269" maxy="2068733.926533"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Tuberculosis Unit]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=8" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>9</Name>
+        <Title><![CDATA[Nutrition Rehabilitation Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115248</westBoundLongitude><eastBoundLongitude>78.207442</eastBoundLongitude><southBoundLatitude>11.916207</southBoundLatitude><northBoundLatitude>17.936562</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115248" miny="11.916207" maxx="78.207442" maxy="17.936562"/>
+<BoundingBox CRS="EPSG:4326" minx="11.916207" miny="74.115248" maxx="17.936562" maxy="78.207442"/>
+<BoundingBox CRS="EPSG:3857" minx="8250471.690528" miny="1336173.733920" maxx="8706012.673958" maxy="2030124.565517"/>
+<BoundingBox CRS="EPSG:102100" minx="8250471.690528" miny="1336173.733920" maxx="8706012.673958" maxy="2030124.565517"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Nutrition Rehabilitation Center]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=9" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>10</Name>
+        <Title><![CDATA[Implantable Loop Recorder Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>75.128560</westBoundLongitude><eastBoundLongitude>77.637935</eastBoundLongitude><southBoundLatitude>12.937619</southBoundLatitude><northBoundLatitude>16.235556</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="75.128560" miny="12.937619" maxx="77.637935" maxy="16.235556"/>
+<BoundingBox CRS="EPSG:4326" minx="12.937619" miny="75.128560" maxx="16.235556" maxy="77.637935"/>
+<BoundingBox CRS="EPSG:3857" minx="8363273.036741" miny="1452606.330416" maxx="8642615.380179" maxy="1832017.637529"/>
+<BoundingBox CRS="EPSG:102100" minx="8363273.036741" miny="1452606.330416" maxx="8642615.380179" maxy="1832017.637529"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Implantable Loop Recorder Center]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=10" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>11</Name>
+        <Title><![CDATA[DrugResistantTBCenter]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.834671</westBoundLongitude><eastBoundLongitude>77.653170</eastBoundLongitude><southBoundLatitude>12.320972</southBoundLatitude><northBoundLatitude>17.337664</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.834671" miny="12.320972" maxx="77.653170" maxy="17.337664"/>
+<BoundingBox CRS="EPSG:4326" minx="12.320972" miny="74.834671" maxx="17.337664" maxy="77.653170"/>
+<BoundingBox CRS="EPSG:3857" minx="8330557.433369" miny="1382259.099060" maxx="8644311.346913" maxy="1960166.793351"/>
+<BoundingBox CRS="EPSG:102100" minx="8330557.433369" miny="1382259.099060" maxx="8644311.346913" maxy="1960166.793351"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[DrugResistantTBCenter]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=11" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>12</Name>
+        <Title><![CDATA[District Tuberculosis Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115258</westBoundLongitude><eastBoundLongitude>78.207407</eastBoundLongitude><southBoundLatitude>11.916207</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115258" miny="11.916207" maxx="78.207407" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.916207" miny="74.115258" maxx="17.934566" maxy="78.207407"/>
+<BoundingBox CRS="EPSG:3857" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+<BoundingBox CRS="EPSG:102100" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[District Tuberculosis Center]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=12" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>13</Name>
+        <Title><![CDATA[Detroit Medical Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.113593</westBoundLongitude><eastBoundLongitude>78.577621</eastBoundLongitude><southBoundLatitude>11.789055</southBoundLatitude><northBoundLatitude>18.266230</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.113593" miny="11.789055" maxx="78.577621" maxy="18.266230"/>
+<BoundingBox CRS="EPSG:4326" minx="11.789055" miny="74.113593" maxx="18.266230" maxy="78.577621"/>
+<BoundingBox CRS="EPSG:3857" minx="8250287.429651" miny="1321710.866721" maxx="8747220.731759" maxy="2068733.926625"/>
+<BoundingBox CRS="EPSG:102100" minx="8250287.429651" miny="1321710.866721" maxx="8747220.731759" maxy="2068733.926625"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Detroit Medical Center]]></Title>
+          <LegendURL width="19" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=13" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>14</Name>
+        <Title><![CDATA[CBNAAT Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115258</westBoundLongitude><eastBoundLongitude>78.207407</eastBoundLongitude><southBoundLatitude>11.916207</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115258" miny="11.916207" maxx="78.207407" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.916207" miny="74.115258" maxx="17.934566" maxy="78.207407"/>
+<BoundingBox CRS="EPSG:3857" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+<BoundingBox CRS="EPSG:102100" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[CBNAAT Center]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=14" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      </Layer>
+      <Layer queryable="1">
+        <Title><![CDATA[KSAPS]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.113494</westBoundLongitude><eastBoundLongitude>78.651950</eastBoundLongitude><southBoundLatitude>11.632661</southBoundLatitude><northBoundLatitude>18.285743</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.113494" miny="11.632661" maxx="78.651950" maxy="18.285743"/>
+<BoundingBox CRS="EPSG:4326" minx="11.632661" miny="74.113494" maxx="18.285743" maxy="78.651950"/>
+<BoundingBox CRS="EPSG:3857" minx="8250276.399620" miny="1303931.014271" maxx="8755494.969944" maxy="2071021.493649"/>
+<BoundingBox CRS="EPSG:102100" minx="8250276.399620" miny="1303931.014271" maxx="8755494.969944" maxy="2071021.493649"/>
+      <Layer queryable="1">
+        <Name>16</Name>
+        <Title><![CDATA[State Reference Laboratory]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.512091</westBoundLongitude><eastBoundLongitude>77.636568</eastBoundLongitude><southBoundLatitude>12.337320</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.512091" miny="12.337320" maxx="77.636568" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="12.337320" miny="74.512091" maxx="17.934566" maxy="77.636568"/>
+<BoundingBox CRS="EPSG:3857" minx="8294647.980913" miny="1384121.825731" maxx="8642463.252198" maxy="2029891.056729"/>
+<BoundingBox CRS="EPSG:102100" minx="8294647.980913" miny="1384121.825731" maxx="8642463.252198" maxy="2029891.056729"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[State Reference Laboratory]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=16" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>17</Name>
+        <Title><![CDATA[National Reference Laboratory]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.598212</westBoundLongitude><eastBoundLongitude>77.598212</eastBoundLongitude><southBoundLatitude>12.940703</southBoundLatitude><northBoundLatitude>12.940703</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.598212" miny="12.940703" maxx="77.598212" maxy="12.940703"/>
+<BoundingBox CRS="EPSG:4326" minx="12.940703" miny="77.598212" maxx="12.940703" maxy="77.598212"/>
+<BoundingBox CRS="EPSG:3857" minx="8638193.442832" miny="1452958.532177" maxx="8638193.442832" maxy="1452958.532177"/>
+<BoundingBox CRS="EPSG:102100" minx="8638193.442832" miny="1452958.532177" maxx="8638193.442832" maxy="1452958.532177"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[National Reference Laboratory]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=17" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>18</Name>
+        <Title><![CDATA[Facility Integrated Counselingand Testing Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.209414</westBoundLongitude><eastBoundLongitude>78.651950</eastBoundLongitude><southBoundLatitude>11.632661</southBoundLatitude><northBoundLatitude>18.285743</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.209414" miny="11.632661" maxx="78.651950" maxy="18.285743"/>
+<BoundingBox CRS="EPSG:4326" minx="11.632661" miny="74.209414" maxx="18.285743" maxy="78.651950"/>
+<BoundingBox CRS="EPSG:3857" minx="8260954.176305" miny="1303931.014271" maxx="8755494.969944" maxy="2071021.493693"/>
+<BoundingBox CRS="EPSG:102100" minx="8260954.176305" miny="1303931.014271" maxx="8755494.969944" maxy="2071021.493693"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Facility Integrated Counselingand Testing Center]]></Title>
+          <LegendURL width="19" height="19">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=18" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>19</Name>
+        <Title><![CDATA[Standalone Integrated Counseling And Testing Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.113593</westBoundLongitude><eastBoundLongitude>78.477809</eastBoundLongitude><southBoundLatitude>11.790580</southBoundLatitude><northBoundLatitude>18.266230</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.113593" miny="11.790580" maxx="78.477809" maxy="18.266230"/>
+<BoundingBox CRS="EPSG:4326" minx="11.790580" miny="74.113593" maxx="18.266230" maxy="78.477809"/>
+<BoundingBox CRS="EPSG:3857" minx="8250287.429651" miny="1321884.265534" maxx="8736109.758269" maxy="2068733.926637"/>
+<BoundingBox CRS="EPSG:102100" minx="8250287.429651" miny="1321884.265534" maxx="8736109.758269" maxy="2068733.926637"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Standalone Integrated Counseling And Testing Centre]]></Title>
+          <LegendURL width="20" height="20">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=19" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>20</Name>
+        <Title><![CDATA[Suraksha Clinic]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115258</westBoundLongitude><eastBoundLongitude>78.350930</eastBoundLongitude><southBoundLatitude>11.914625</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115258" miny="11.914625" maxx="78.350930" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.914625" miny="74.115258" maxx="17.934566" maxy="78.350930"/>
+<BoundingBox CRS="EPSG:3857" minx="8250472.794010" miny="1335993.762781" maxx="8721985.625438" maxy="2029891.057108"/>
+<BoundingBox CRS="EPSG:102100" minx="8250472.794010" miny="1335993.762781" maxx="8721985.625438" maxy="2029891.057108"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Suraksha Clinic]]></Title>
+          <LegendURL width="20" height="20">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=20" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>21</Name>
+        <Title><![CDATA[NACO AIDS Blood Bank]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115702</westBoundLongitude><eastBoundLongitude>78.349987</eastBoundLongitude><southBoundLatitude>11.914603</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115702" miny="11.914603" maxx="78.349987" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.914603" miny="74.115702" maxx="17.934566" maxy="78.349987"/>
+<BoundingBox CRS="EPSG:3857" minx="8250522.164606" miny="1335991.260027" maxx="8721880.700201" maxy="2029891.057024"/>
+<BoundingBox CRS="EPSG:102100" minx="8250522.164606" miny="1335991.260027" maxx="8721880.700201" maxy="2029891.057024"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[NACO AIDS Blood Bank]]></Title>
+          <LegendURL width="19" height="23">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=21" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>22</Name>
+        <Title><![CDATA[Regional Blood Transfusion Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.840638</westBoundLongitude><eastBoundLongitude>77.697248</eastBoundLongitude><southBoundLatitude>12.308357</southBoundLatitude><northBoundLatitude>16.328856</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.840638" miny="12.308357" maxx="77.697248" maxy="16.328856"/>
+<BoundingBox CRS="EPSG:4326" minx="12.308357" miny="74.840638" maxx="16.328856" maxy="77.697248"/>
+<BoundingBox CRS="EPSG:3857" minx="8331221.715753" miny="1380821.732429" maxx="8649218.087354" maxy="1842837.733990"/>
+<BoundingBox CRS="EPSG:102100" minx="8331221.715753" miny="1380821.732429" maxx="8649218.087354" maxy="1842837.733990"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Regional Blood Transfusion Center]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=22" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>23</Name>
+        <Title><![CDATA[Antiretroviral Therapy Plus Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.378584</westBoundLongitude><eastBoundLongitude>78.470147</eastBoundLongitude><southBoundLatitude>11.790222</southBoundLatitude><northBoundLatitude>17.875606</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.378584" miny="11.790222" maxx="78.470147" maxy="17.875606"/>
+<BoundingBox CRS="EPSG:4326" minx="11.790222" miny="74.378584" maxx="17.875606" maxy="78.470147"/>
+<BoundingBox CRS="EPSG:3857" minx="8279786.133503" miny="1321843.521312" maxx="8735256.783574" maxy="2022993.534444"/>
+<BoundingBox CRS="EPSG:102100" minx="8279786.133503" miny="1321843.521312" maxx="8735256.783574" maxy="2022993.534444"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Antiretroviral Therapy Plus Centre]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=23" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>24</Name>
+        <Title><![CDATA[Antiretroviral Therapy Link Plus Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.292134</westBoundLongitude><eastBoundLongitude>78.259739</eastBoundLongitude><southBoundLatitude>12.048123</southBoundLatitude><northBoundLatitude>18.266230</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.292134" miny="12.048123" maxx="78.259739" maxy="18.266230"/>
+<BoundingBox CRS="EPSG:4326" minx="12.048123" miny="74.292134" maxx="18.266230" maxy="78.259739"/>
+<BoundingBox CRS="EPSG:3857" minx="8270162.534181" miny="1351185.555821" maxx="8711834.318188" maxy="2068733.926685"/>
+<BoundingBox CRS="EPSG:102100" minx="8270162.534181" miny="1351185.555821" maxx="8711834.318188" maxy="2068733.926685"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Antiretroviral Therapy Link Plus Centre]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=24" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>25</Name>
+        <Title><![CDATA[Antiretroviral Therapy Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115258</westBoundLongitude><eastBoundLongitude>78.207407</eastBoundLongitude><southBoundLatitude>11.916207</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115258" miny="11.916207" maxx="78.207407" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.916207" miny="74.115258" maxx="17.934566" maxy="78.207407"/>
+<BoundingBox CRS="EPSG:3857" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+<BoundingBox CRS="EPSG:102100" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Antiretroviral Therapy Centre]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=25" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      </Layer>
+      <Layer queryable="1">
+        <Title><![CDATA[Directorate Of Ayush]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>30.000000</westBoundLongitude><eastBoundLongitude>120.000000</eastBoundLongitude><southBoundLatitude>-89.000000</southBoundLatitude><northBoundLatitude>89.000000</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="30.000000" miny="-89.000000" maxx="120.000000" maxy="89.000000"/>
+<BoundingBox CRS="EPSG:4326" minx="-89.000000" miny="30.000000" maxx="89.000000" maxy="120.000000"/>
+<BoundingBox CRS="EPSG:3857" minx="3339584.723798" miny="-30240971.958386" maxx="13358338.895193" maxy="30240971.958386"/>
+<BoundingBox CRS="EPSG:102100" minx="3339584.723798" miny="-30240971.958386" maxx="13358338.895193" maxy="30240971.958386"/>
+      <Layer queryable="1">
+        <Name>27</Name>
+        <Title><![CDATA[Directorate of Ayush]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.572700</westBoundLongitude><eastBoundLongitude>77.572700</eastBoundLongitude><southBoundLatitude>12.979840</southBoundLatitude><northBoundLatitude>12.979840</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.572700" miny="12.979840" maxx="77.572700" maxy="12.979840"/>
+<BoundingBox CRS="EPSG:4326" minx="12.979840" miny="77.572700" maxx="12.979840" maxy="77.572700"/>
+<BoundingBox CRS="EPSG:3857" minx="8635353.487837" miny="1457429.124269" maxx="8635353.487837" maxy="1457429.124269"/>
+<BoundingBox CRS="EPSG:102100" minx="8635353.487837" miny="1457429.124269" maxx="8635353.487837" maxy="1457429.124269"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Directorate of Ayush]]></Title>
+          <LegendURL width="22" height="21">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=27" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>28</Name>
+        <Title><![CDATA[Ayush Drug Licensing Authority]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.594772</westBoundLongitude><eastBoundLongitude>77.594772</eastBoundLongitude><southBoundLatitude>12.971612</southBoundLatitude><northBoundLatitude>12.971612</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.594772" miny="12.971612" maxx="77.594772" maxy="12.971612"/>
+<BoundingBox CRS="EPSG:4326" minx="12.971612" miny="77.594772" maxx="12.971612" maxy="77.594772"/>
+<BoundingBox CRS="EPSG:3857" minx="8637810.515946" miny="1456489.176042" maxx="8637810.515946" maxy="1456489.176042"/>
+<BoundingBox CRS="EPSG:102100" minx="8637810.515946" miny="1456489.176042" maxx="8637810.515946" maxy="1456489.176042"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Ayush Drug Licensing Authority]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=28" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>29</Name>
+        <Title><![CDATA[Ayush Drug Testing Laboratory]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.582719</westBoundLongitude><eastBoundLongitude>77.582719</eastBoundLongitude><southBoundLatitude>12.943414</southBoundLatitude><northBoundLatitude>12.943414</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.582719" miny="12.943414" maxx="77.582719" maxy="12.943414"/>
+<BoundingBox CRS="EPSG:4326" minx="12.943414" miny="77.582719" maxx="12.943414" maxy="77.582719"/>
+<BoundingBox CRS="EPSG:3857" minx="8636468.788079" miny="1453268.133746" maxx="8636468.788079" maxy="1453268.133746"/>
+<BoundingBox CRS="EPSG:102100" minx="8636468.788079" miny="1453268.133746" maxx="8636468.788079" maxy="1453268.133746"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Ayush Drug Testing Laboratory]]></Title>
+          <LegendURL width="18" height="22">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=29" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>30</Name>
+        <Title><![CDATA[Ayush Training Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.300652</westBoundLongitude><eastBoundLongitude>77.300652</eastBoundLongitude><southBoundLatitude>12.801288</southBoundLatitude><northBoundLatitude>12.801288</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.300652" miny="12.801288" maxx="77.300652" maxy="12.801288"/>
+<BoundingBox CRS="EPSG:4326" minx="12.801288" miny="77.300652" maxx="12.801288" maxy="77.300652"/>
+<BoundingBox CRS="EPSG:3857" minx="8605069.218656" miny="1437038.931180" maxx="8605069.218656" maxy="1437038.931180"/>
+<BoundingBox CRS="EPSG:102100" minx="8605069.218656" miny="1437038.931180" maxx="8605069.218656" maxy="1437038.931180"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Ayush Training Centre]]></Title>
+          <LegendURL width="22" height="22">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=30" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>31</Name>
+        <Title><![CDATA[Ayush Research Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>76.632050</westBoundLongitude><eastBoundLongitude>76.632050</eastBoundLongitude><southBoundLatitude>12.342050</southBoundLatitude><northBoundLatitude>12.342050</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="76.632050" miny="12.342050" maxx="76.632050" maxy="12.342050"/>
+<BoundingBox CRS="EPSG:4326" minx="12.342050" miny="76.632050" maxx="12.342050" maxy="76.632050"/>
+<BoundingBox CRS="EPSG:3857" minx="8530640.776306" miny="1384660.841999" maxx="8530640.776306" maxy="1384660.841999"/>
+<BoundingBox CRS="EPSG:102100" minx="8530640.776306" miny="1384660.841999" maxx="8530640.776306" maxy="1384660.841999"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Ayush Research Centre]]></Title>
+          <LegendURL width="21" height="21">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=31" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>32</Name>
+        <Title><![CDATA[Panchakarma Unit]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>76.632417</westBoundLongitude><eastBoundLongitude>76.632417</eastBoundLongitude><southBoundLatitude>12.340956</southBoundLatitude><northBoundLatitude>12.340956</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="76.632417" miny="12.340956" maxx="76.632417" maxy="12.340956"/>
+<BoundingBox CRS="EPSG:4326" minx="12.340956" miny="76.632417" maxx="12.340956" maxy="76.632417"/>
+<BoundingBox CRS="EPSG:3857" minx="8530681.599935" miny="1384536.139241" maxx="8530681.599935" maxy="1384536.139241"/>
+<BoundingBox CRS="EPSG:102100" minx="8530681.599935" miny="1384536.139241" maxx="8530681.599935" maxy="1384536.139241"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Panchakarma Unit]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=32" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>33</Name>
+        <Title><![CDATA[District  Ayush Office]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.117382</westBoundLongitude><eastBoundLongitude>78.207822</eastBoundLongitude><southBoundLatitude>11.919620</southBoundLatitude><northBoundLatitude>17.933737</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.117382" miny="11.919620" maxx="78.207822" maxy="17.933737"/>
+<BoundingBox CRS="EPSG:4326" minx="11.919620" miny="74.117382" maxx="17.933737" maxy="78.207822"/>
+<BoundingBox CRS="EPSG:3857" minx="8250709.193612" miny="1336562.016525" maxx="8706054.931896" maxy="2029794.064546"/>
+<BoundingBox CRS="EPSG:102100" minx="8250709.193612" miny="1336562.016525" maxx="8706054.931896" maxy="2029794.064546"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[District  Ayush Office]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=33" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>34</Name>
+        <Title><![CDATA[Unani College]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>75.700095</westBoundLongitude><eastBoundLongitude>77.590397</eastBoundLongitude><southBoundLatitude>12.982856</southBoundLatitude><northBoundLatitude>17.365930</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="75.700095" miny="12.982856" maxx="77.590397" maxy="17.365930"/>
+<BoundingBox CRS="EPSG:4326" minx="12.982856" miny="75.700095" maxx="17.365930" maxy="77.590397"/>
+<BoundingBox CRS="EPSG:3857" minx="8426896.038617" miny="1457773.690470" maxx="8637323.535937" maxy="1963463.326428"/>
+<BoundingBox CRS="EPSG:102100" minx="8426896.038617" miny="1457773.690470" maxx="8637323.535937" maxy="1963463.326428"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Unani College]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=34" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>35</Name>
+        <Title><![CDATA[NatureCure And Yoga College]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.993536</westBoundLongitude><eastBoundLongitude>77.627388</eastBoundLongitude><southBoundLatitude>12.331894</southBoundLatitude><northBoundLatitude>13.069000</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.993536" miny="12.331894" maxx="77.627388" maxy="13.069000"/>
+<BoundingBox CRS="EPSG:4326" minx="12.331894" miny="74.993536" maxx="13.069000" maxy="77.627388"/>
+<BoundingBox CRS="EPSG:3857" minx="8348242.252713" miny="1383503.568388" maxx="8641441.266854" maxy="1467616.466755"/>
+<BoundingBox CRS="EPSG:102100" minx="8348242.252713" miny="1383503.568388" maxx="8641441.266854" maxy="1467616.466755"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[NatureCure And Yoga College]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=35" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>36</Name>
+        <Title><![CDATA[Homoeopathy College]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>75.844198</westBoundLongitude><eastBoundLongitude>77.609101</eastBoundLongitude><southBoundLatitude>11.804750</southBoundLatitude><northBoundLatitude>15.145690</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="75.844198" miny="11.804750" maxx="77.609101" maxy="15.145690"/>
+<BoundingBox CRS="EPSG:4326" minx="11.804750" miny="75.844198" maxx="15.145690" maxy="77.609101"/>
+<BoundingBox CRS="EPSG:3857" minx="8442937.543483" miny="1323495.708964" maxx="8639405.554462" maxy="1705996.151974"/>
+<BoundingBox CRS="EPSG:102100" minx="8442937.543483" miny="1323495.708964" maxx="8639405.554462" maxy="1705996.151974"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Homoeopathy College]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=36" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>37</Name>
+        <Title><![CDATA[Govt Unani Hospital]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.528025</westBoundLongitude><eastBoundLongitude>77.598460</eastBoundLongitude><southBoundLatitude>12.310470</southBoundLatitude><northBoundLatitude>17.931019</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.528025" miny="12.310470" maxx="77.598460" maxy="17.931019"/>
+<BoundingBox CRS="EPSG:4326" minx="12.310470" miny="74.528025" maxx="17.931019" maxy="77.598460"/>
+<BoundingBox CRS="EPSG:3857" minx="8296421.793156" miny="1381062.391144" maxx="8638221.034578" maxy="2029476.074466"/>
+<BoundingBox CRS="EPSG:102100" minx="8296421.793156" miny="1381062.391144" maxx="8638221.034578" maxy="2029476.074466"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt Unani Hospital]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=37" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>38</Name>
+        <Title><![CDATA[Govt Unani Dispensary]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.119289</westBoundLongitude><eastBoundLongitude>78.481094</eastBoundLongitude><southBoundLatitude>11.765868</southBoundLatitude><northBoundLatitude>18.112096</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.119289" miny="11.765868" maxx="78.481094" maxy="18.112096"/>
+<BoundingBox CRS="EPSG:4326" minx="11.765868" miny="74.119289" maxx="18.112096" maxy="78.481094"/>
+<BoundingBox CRS="EPSG:3857" minx="8250921.493972" miny="1319074.226831" maxx="8736475.448154" maxy="2050673.390155"/>
+<BoundingBox CRS="EPSG:102100" minx="8250921.493972" miny="1319074.226831" maxx="8736475.448154" maxy="2050673.390155"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt Unani Dispensary]]></Title>
+          <LegendURL width="22" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=38" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>39</Name>
+        <Title><![CDATA[Govt NatureCure And Yoga Hospital]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>75.844180</westBoundLongitude><eastBoundLongitude>77.609101</eastBoundLongitude><southBoundLatitude>11.798609</southBoundLatitude><northBoundLatitude>15.145690</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="75.844180" miny="11.798609" maxx="77.609101" maxy="15.145690"/>
+<BoundingBox CRS="EPSG:4326" minx="11.798609" miny="75.844180" maxx="15.145690" maxy="77.609101"/>
+<BoundingBox CRS="EPSG:3857" minx="8442935.448716" miny="1322797.356492" maxx="8639405.554590" maxy="1705996.151993"/>
+<BoundingBox CRS="EPSG:102100" minx="8442935.448716" miny="1322797.356492" maxx="8639405.554590" maxy="1705996.151993"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt NatureCure And Yoga Hospital]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=39" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>40</Name>
+        <Title><![CDATA[Govt NatureCure And Yoga Dispensary]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.129427</westBoundLongitude><eastBoundLongitude>77.268381</eastBoundLongitude><southBoundLatitude>11.924022</southBoundLatitude><northBoundLatitude>16.828719</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.129427" miny="11.924022" maxx="77.268381" maxy="16.828719"/>
+<BoundingBox CRS="EPSG:4326" minx="11.924022" miny="74.129427" maxx="16.828719" maxy="77.268381"/>
+<BoundingBox CRS="EPSG:3857" minx="8252050.088918" miny="1337062.797304" maxx="8601476.822599" maxy="1900895.992838"/>
+<BoundingBox CRS="EPSG:102100" minx="8252050.088918" miny="1337062.797304" maxx="8601476.822599" maxy="1900895.992838"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt NatureCure And Yoga Dispensary]]></Title>
+          <LegendURL width="22" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=40" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>41</Name>
+        <Title><![CDATA[Govt NatureCure Hospital]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>75.915416</westBoundLongitude><eastBoundLongitude>76.655697</eastBoundLongitude><southBoundLatitude>12.301276</southBoundLatitude><northBoundLatitude>14.462146</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="75.915416" miny="12.301276" maxx="76.655697" maxy="14.462146"/>
+<BoundingBox CRS="EPSG:4326" minx="12.301276" miny="75.915416" maxx="14.462146" maxy="76.655697"/>
+<BoundingBox CRS="EPSG:3857" minx="8450865.411528" miny="1380014.907731" maxx="8533273.146362" maxy="1627291.332618"/>
+<BoundingBox CRS="EPSG:102100" minx="8450865.411528" miny="1380014.907731" maxx="8533273.146362" maxy="1627291.332618"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt NatureCure Hospital]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=41" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>42</Name>
+        <Title><![CDATA[Govt NatureCure Dispensary]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.512473</westBoundLongitude><eastBoundLongitude>77.643288</eastBoundLongitude><southBoundLatitude>12.407481</southBoundLatitude><northBoundLatitude>17.934329</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.512473" miny="12.407481" maxx="77.643288" maxy="17.934329"/>
+<BoundingBox CRS="EPSG:4326" minx="12.407481" miny="74.512473" maxx="17.934329" maxy="77.643288"/>
+<BoundingBox CRS="EPSG:3857" minx="8294690.505970" miny="1392117.836367" maxx="8643211.280806" maxy="2029863.321006"/>
+<BoundingBox CRS="EPSG:102100" minx="8294690.505970" miny="1392117.836367" maxx="8643211.280806" maxy="2029863.321006"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt NatureCure Dispensary]]></Title>
+          <LegendURL width="22" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=42" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>43</Name>
+        <Title><![CDATA[Govt Homoeopathy Hospital]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.613776</westBoundLongitude><eastBoundLongitude>78.189678</eastBoundLongitude><southBoundLatitude>12.193630</southBoundLatitude><northBoundLatitude>17.344305</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.613776" miny="12.193630" maxx="78.189678" maxy="17.344305"/>
+<BoundingBox CRS="EPSG:4326" minx="12.193630" miny="74.613776" maxx="17.344305" maxy="78.189678"/>
+<BoundingBox CRS="EPSG:3857" minx="8305967.601045" miny="1367752.738990" maxx="8704035.185195" maxy="1960941.295977"/>
+<BoundingBox CRS="EPSG:102100" minx="8305967.601045" miny="1367752.738990" maxx="8704035.185195" maxy="1960941.295977"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt Homoeopathy Hospital]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=43" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>44</Name>
+        <Title><![CDATA[Govt Homoeopathy Dispensary]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.120172</westBoundLongitude><eastBoundLongitude>78.207403</eastBoundLongitude><southBoundLatitude>11.915485</southBoundLatitude><northBoundLatitude>17.934367</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.120172" miny="11.915485" maxx="78.207403" maxy="17.934367"/>
+<BoundingBox CRS="EPSG:4326" minx="11.915485" miny="74.120172" maxx="17.934367" maxy="78.207403"/>
+<BoundingBox CRS="EPSG:3857" minx="8251019.779880" miny="1336091.549936" maxx="8706008.282878" maxy="2029867.749642"/>
+<BoundingBox CRS="EPSG:102100" minx="8251019.779880" miny="1336091.549936" maxx="8706008.282878" maxy="2029867.749642"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt Homoeopathy Dispensary]]></Title>
+          <LegendURL width="22" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=44" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>45</Name>
+        <Title><![CDATA[Govt Ayurveda Hospital]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.116138</westBoundLongitude><eastBoundLongitude>78.287112</eastBoundLongitude><southBoundLatitude>11.798455</southBoundLatitude><northBoundLatitude>18.061994</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.116138" miny="11.798455" maxx="78.287112" maxy="18.061994"/>
+<BoundingBox CRS="EPSG:4326" minx="11.798455" miny="74.116138" maxx="18.061994" maxy="78.287112"/>
+<BoundingBox CRS="EPSG:3857" minx="8250570.710734" miny="1322779.762708" maxx="8714881.426824" maxy="2044806.125501"/>
+<BoundingBox CRS="EPSG:102100" minx="8250570.710734" miny="1322779.762708" maxx="8714881.426824" maxy="2044806.125501"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt Ayurveda Hospital]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=45" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>46</Name>
+        <Title><![CDATA[Govt Ayurveda Dispensary]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.295101</westBoundLongitude><eastBoundLongitude>78.533436</eastBoundLongitude><southBoundLatitude>11.676752</southBoundLatitude><northBoundLatitude>18.268118</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.295101" miny="11.676752" maxx="78.533436" maxy="18.268118"/>
+<BoundingBox CRS="EPSG:4326" minx="11.676752" miny="74.295101" maxx="18.268118" maxy="78.533436"/>
+<BoundingBox CRS="EPSG:3857" minx="8270492.847191" miny="1308942.535768" maxx="8742302.065576" maxy="2068955.313602"/>
+<BoundingBox CRS="EPSG:102100" minx="8270492.847191" miny="1308942.535768" maxx="8742302.065576" maxy="2068955.313602"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Govt Ayurveda Dispensary]]></Title>
+          <LegendURL width="22" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=46" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>47</Name>
+        <Title><![CDATA[Ayurveda Board]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.573504</westBoundLongitude><eastBoundLongitude>77.594426</eastBoundLongitude><southBoundLatitude>12.971627</southBoundLatitude><northBoundLatitude>12.979750</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.573504" miny="12.971627" maxx="77.594426" maxy="12.979750"/>
+<BoundingBox CRS="EPSG:4326" minx="12.971627" miny="77.573504" maxx="12.979750" maxy="77.594426"/>
+<BoundingBox CRS="EPSG:3857" minx="8635442.982774" miny="1456490.958837" maxx="8637772.006549" maxy="1457418.878836"/>
+<BoundingBox CRS="EPSG:102100" minx="8635442.982774" miny="1456490.958837" maxx="8637772.006549" maxy="1457418.878836"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Ayurveda Board]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=47" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>48</Name>
+        <Title><![CDATA[Ayurveda College]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>30.000000</westBoundLongitude><eastBoundLongitude>120.000000</eastBoundLongitude><southBoundLatitude>-89.000000</southBoundLatitude><northBoundLatitude>89.000000</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="30.000000" miny="-89.000000" maxx="120.000000" maxy="89.000000"/>
+<BoundingBox CRS="EPSG:4326" minx="-89.000000" miny="30.000000" maxx="89.000000" maxy="120.000000"/>
+<BoundingBox CRS="EPSG:3857" minx="3339584.723798" miny="-30240971.958386" maxx="13358338.895193" maxy="30240971.958386"/>
+<BoundingBox CRS="EPSG:102100" minx="3339584.723798" miny="-30240971.958386" maxx="13358338.895193" maxy="30240971.958386"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Ayurveda College]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=48" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      </Layer>
+      <Layer queryable="1">
+        <Title><![CDATA[Drug Control Department]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.095999</westBoundLongitude><eastBoundLongitude>78.606199</eastBoundLongitude><southBoundLatitude>11.710184</southBoundLatitude><northBoundLatitude>18.385781</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.095999" miny="11.710184" maxx="78.606199" maxy="18.385781"/>
+<BoundingBox CRS="EPSG:4326" minx="11.710184" miny="74.095999" maxx="18.385781" maxy="78.606199"/>
+<BoundingBox CRS="EPSG:3857" minx="8248328.899103" miny="1312743.113685" maxx="8750402.035933" maxy="2082753.383306"/>
+<BoundingBox CRS="EPSG:102100" minx="8248328.899103" miny="1312743.113685" maxx="8750402.035933" maxy="2082753.383306"/>
+      <Layer queryable="1">
+        <Name>50</Name>
+        <Title><![CDATA[Licensed Medical Shop]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.095999</westBoundLongitude><eastBoundLongitude>78.606199</eastBoundLongitude><southBoundLatitude>11.710184</southBoundLatitude><northBoundLatitude>18.385781</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.095999" miny="11.710184" maxx="78.606199" maxy="18.385781"/>
+<BoundingBox CRS="EPSG:4326" minx="11.710184" miny="74.095999" maxx="18.385781" maxy="78.606199"/>
+<BoundingBox CRS="EPSG:3857" minx="8248328.899103" miny="1312743.113685" maxx="8750402.035933" maxy="2082753.383306"/>
+<BoundingBox CRS="EPSG:102100" minx="8248328.899103" miny="1312743.113685" maxx="8750402.035933" maxy="2082753.383306"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Licensed Medical Shop]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=50" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>51</Name>
+        <Title><![CDATA[Generic Medical Shop]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.292088</westBoundLongitude><eastBoundLongitude>78.477809</eastBoundLongitude><southBoundLatitude>11.790222</southBoundLatitude><northBoundLatitude>18.266230</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.292088" miny="11.790222" maxx="78.477809" maxy="18.266230"/>
+<BoundingBox CRS="EPSG:4326" minx="11.790222" miny="74.292088" maxx="18.266230" maxy="78.477809"/>
+<BoundingBox CRS="EPSG:3857" minx="8270157.379608" miny="1321843.521312" maxx="8736109.758269" maxy="2068733.926580"/>
+<BoundingBox CRS="EPSG:102100" minx="8270157.379608" miny="1321843.521312" maxx="8736109.758269" maxy="2068733.926580"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Generic Medical Shop]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=51" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>52</Name>
+        <Title><![CDATA[Drug Testing Laboratory]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.582719</westBoundLongitude><eastBoundLongitude>77.582719</eastBoundLongitude><southBoundLatitude>12.943414</southBoundLatitude><northBoundLatitude>12.943414</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.582719" miny="12.943414" maxx="77.582719" maxy="12.943414"/>
+<BoundingBox CRS="EPSG:4326" minx="12.943414" miny="77.582719" maxx="12.943414" maxy="77.582719"/>
+<BoundingBox CRS="EPSG:3857" minx="8636468.788079" miny="1453268.133746" maxx="8636468.788079" maxy="1453268.133746"/>
+<BoundingBox CRS="EPSG:102100" minx="8636468.788079" miny="1453268.133746" maxx="8636468.788079" maxy="1453268.133746"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Drug Testing Laboratory]]></Title>
+          <LegendURL width="23" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=52" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>53</Name>
+        <Title><![CDATA[Assistant Drug Controller Office]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115685</westBoundLongitude><eastBoundLongitude>78.197603</eastBoundLongitude><southBoundLatitude>11.904799</southBoundLatitude><northBoundLatitude>17.909999</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115685" miny="11.904799" maxx="78.197603" maxy="17.909999"/>
+<BoundingBox CRS="EPSG:4326" minx="11.904799" miny="74.115685" maxx="17.909999" maxy="78.197603"/>
+<BoundingBox CRS="EPSG:3857" minx="8250520.356704" miny="1334875.822173" maxx="8704917.307727" maxy="2027016.740896"/>
+<BoundingBox CRS="EPSG:102100" minx="8250520.356704" miny="1334875.822173" maxx="8704917.307727" maxy="2027016.740896"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Assistant Drug Controller Office]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=53" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>54</Name>
+        <Title><![CDATA[Approved Analytical Laboratory]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.825161</westBoundLongitude><eastBoundLongitude>77.831072</eastBoundLongitude><southBoundLatitude>12.334885</southBoundLatitude><northBoundLatitude>13.390971</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.825161" miny="12.334885" maxx="77.831072" maxy="13.390971"/>
+<BoundingBox CRS="EPSG:4326" minx="12.334885" miny="74.825161" maxx="13.390971" maxy="77.831072"/>
+<BoundingBox CRS="EPSG:3857" minx="8329498.805117" miny="1383844.415299" maxx="8664115.348969" maxy="1504435.323703"/>
+<BoundingBox CRS="EPSG:102100" minx="8329498.805117" miny="1383844.415299" maxx="8664115.348969" maxy="1504435.323703"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Approved Analytical Laboratory]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=54" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>55</Name>
+        <Title><![CDATA[Blood Bank]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115702</westBoundLongitude><eastBoundLongitude>78.349987</eastBoundLongitude><southBoundLatitude>11.718212</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115702" miny="11.718212" maxx="78.349987" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.718212" miny="74.115702" maxx="17.934566" maxy="78.349987"/>
+<BoundingBox CRS="EPSG:3857" minx="8250522.164606" miny="1313655.742496" maxx="8721880.700201" maxy="2029891.057024"/>
+<BoundingBox CRS="EPSG:102100" minx="8250522.164606" miny="1313655.742496" maxx="8721880.700201" maxy="2029891.057024"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Blood Bank]]></Title>
+          <LegendURL width="18" height="20">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=55" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>56</Name>
+        <Title><![CDATA[Blood Storage Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.295124</westBoundLongitude><eastBoundLongitude>78.477749</eastBoundLongitude><southBoundLatitude>11.877503</southBoundLatitude><northBoundLatitude>18.265785</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.295124" miny="11.877503" maxx="78.477749" maxy="18.265785"/>
+<BoundingBox CRS="EPSG:4326" minx="11.877503" miny="74.295124" maxx="18.265785" maxy="78.477749"/>
+<BoundingBox CRS="EPSG:3857" minx="8270495.371029" miny="1331770.642776" maxx="8736103.014398" maxy="2068681.813050"/>
+<BoundingBox CRS="EPSG:102100" minx="8270495.371029" miny="1331770.642776" maxx="8736103.014398" maxy="2068681.813050"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Blood Storage Center]]></Title>
+          <LegendURL width="22" height="22">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=56" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>57</Name>
+        <Title><![CDATA[Drug Controller Office]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>75.115809</westBoundLongitude><eastBoundLongitude>76.970633</eastBoundLongitude><southBoundLatitude>12.314763</southBoundLatitude><northBoundLatitude>17.341859</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="75.115809" miny="12.314763" maxx="76.970633" maxy="17.341859"/>
+<BoundingBox CRS="EPSG:4326" minx="12.314763" miny="75.115809" maxx="17.341859" maxy="76.970633"/>
+<BoundingBox CRS="EPSG:3857" minx="8361853.626922" miny="1381551.620652" maxx="8568331.719599" maxy="1960655.963714"/>
+<BoundingBox CRS="EPSG:102100" minx="8361853.626922" miny="1381551.620652" maxx="8568331.719599" maxy="1960655.963714"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Drug Controller Office]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=57" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>58</Name>
+        <Title><![CDATA[Regional Drug Testing Laboratory Office]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.988583</westBoundLongitude><eastBoundLongitude>77.614833</eastBoundLongitude><southBoundLatitude>12.982417</southBoundLatitude><northBoundLatitude>15.469945</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.988583" miny="12.982417" maxx="77.614833" maxy="15.469945"/>
+<BoundingBox CRS="EPSG:4326" minx="12.982417" miny="74.988583" maxx="15.469945" maxy="77.614833"/>
+<BoundingBox CRS="EPSG:3857" minx="8347690.911961" miny="1457723.488481" maxx="8640043.672408" maxy="1743419.797375"/>
+<BoundingBox CRS="EPSG:102100" minx="8347690.911961" miny="1457723.488481" maxx="8640043.672408" maxy="1743419.797375"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Regional Drug Testing Laboratory Office]]></Title>
+          <LegendURL width="22" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=58" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      </Layer>
+      <Layer queryable="1">
+        <Title><![CDATA[Health And Family Welfare]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.068144</westBoundLongitude><eastBoundLongitude>78.680838</eastBoundLongitude><southBoundLatitude>11.578881</southBoundLatitude><northBoundLatitude>18.491288</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.068144" miny="11.578881" maxx="78.680838" maxy="18.491288"/>
+<BoundingBox CRS="EPSG:4326" minx="11.578881" miny="74.068144" maxx="18.491288" maxy="78.680838"/>
+<BoundingBox CRS="EPSG:3857" minx="8245228.087723" miny="1297819.337299" maxx="8758710.793974" maxy="2095133.846150"/>
+<BoundingBox CRS="EPSG:102100" minx="8245228.087723" miny="1297819.337299" maxx="8758710.793974" maxy="2095133.846150"/>
+      <Layer queryable="1">
+        <Name>60</Name>
+        <Title><![CDATA[Transit Clinic]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.546914</westBoundLongitude><eastBoundLongitude>77.563640</eastBoundLongitude><southBoundLatitude>13.008309</southBoundLatitude><northBoundLatitude>13.024229</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.546914" miny="13.008309" maxx="77.563640" maxy="13.024229"/>
+<BoundingBox CRS="EPSG:4326" minx="13.008309" miny="77.546914" maxx="13.024229" maxy="77.563640"/>
+<BoundingBox CRS="EPSG:3857" minx="8632482.934416" miny="1460681.605830" maxx="8634344.913892" maxy="1462500.559120"/>
+<BoundingBox CRS="EPSG:102100" minx="8632482.934416" miny="1460681.605830" maxx="8634344.913892" maxy="1462500.559120"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Transit Clinic]]></Title>
+          <LegendURL width="20" height="24">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=60" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>61</Name>
+        <Title><![CDATA[KIOSK]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.803374</westBoundLongitude><eastBoundLongitude>77.663939</eastBoundLongitude><southBoundLatitude>12.270760</southBoundLatitude><northBoundLatitude>13.115381</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.803374" miny="12.270760" maxx="77.663939" maxy="13.115381"/>
+<BoundingBox CRS="EPSG:4326" minx="12.270760" miny="74.803374" maxx="13.115381" maxy="77.663939"/>
+<BoundingBox CRS="EPSG:3857" minx="8327073.493900" miny="1376538.248480" maxx="8645510.125601" maxy="1472917.378848"/>
+<BoundingBox CRS="EPSG:102100" minx="8327073.493900" miny="1376538.248480" maxx="8645510.125601" maxy="1472917.378848"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[KIOSK]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=61" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>62</Name>
+        <Title><![CDATA[Health Extension Clinic]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.299842</westBoundLongitude><eastBoundLongitude>78.292636</eastBoundLongitude><southBoundLatitude>12.366710</southBoundLatitude><northBoundLatitude>18.369440</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.299842" miny="12.366710" maxx="78.292636" maxy="18.369440"/>
+<BoundingBox CRS="EPSG:4326" minx="12.366710" miny="74.299842" maxx="18.369440" maxy="78.292636"/>
+<BoundingBox CRS="EPSG:3857" minx="8271020.548096" miny="1387471.083564" maxx="8715496.352243" maxy="2080836.496843"/>
+<BoundingBox CRS="EPSG:102100" minx="8271020.548096" miny="1387471.083564" maxx="8715496.352243" maxy="2080836.496843"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Health Extension Clinic]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=62" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>63</Name>
+        <Title><![CDATA[Non Communicable Diseases Clinic]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.379811</westBoundLongitude><eastBoundLongitude>78.463311</eastBoundLongitude><southBoundLatitude>11.983411</southBoundLatitude><northBoundLatitude>17.518508</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.379811" miny="11.983411" maxx="78.463311" maxy="17.518508"/>
+<BoundingBox CRS="EPSG:4326" minx="11.983411" miny="74.379811" maxx="17.518508" maxy="78.463311"/>
+<BoundingBox CRS="EPSG:3857" minx="8279922.721870" miny="1343820.566379" maxx="8734495.837426" maxy="1981266.839434"/>
+<BoundingBox CRS="EPSG:102100" minx="8279922.721870" miny="1343820.566379" maxx="8734495.837426" maxy="1981266.839434"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Non Communicable Diseases Clinic]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=63" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>64</Name>
+        <Title><![CDATA[ENT Hospital]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115258</westBoundLongitude><eastBoundLongitude>78.207407</eastBoundLongitude><southBoundLatitude>11.916207</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115258" miny="11.916207" maxx="78.207407" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.916207" miny="74.115258" maxx="17.934566" maxy="78.207407"/>
+<BoundingBox CRS="EPSG:3857" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+<BoundingBox CRS="EPSG:102100" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[ENT Hospital]]></Title>
+          <LegendURL width="19" height="19">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=64" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>65</Name>
+        <Title><![CDATA[Tertiary Health Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.219938</westBoundLongitude><eastBoundLongitude>78.520239</eastBoundLongitude><southBoundLatitude>12.276195</southBoundLatitude><northBoundLatitude>18.398311</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.219938" miny="12.276195" maxx="78.520239" maxy="18.398311"/>
+<BoundingBox CRS="EPSG:4326" minx="12.276195" miny="74.219938" maxx="18.398311" maxy="78.520239"/>
+<BoundingBox CRS="EPSG:3857" minx="8262125.734247" miny="1377157.377592" maxx="8740833.003508" maxy="2084223.302390"/>
+<BoundingBox CRS="EPSG:102100" minx="8262125.734247" miny="1377157.377592" maxx="8740833.003508" maxy="2084223.302390"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Tertiary Health Center]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=65" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>66</Name>
+        <Title><![CDATA[Other Labs]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.581010</westBoundLongitude><eastBoundLongitude>77.695882</eastBoundLongitude><southBoundLatitude>12.806500</southBoundLatitude><northBoundLatitude>13.001472</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.581010" miny="12.806500" maxx="77.695882" maxy="13.001472"/>
+<BoundingBox CRS="EPSG:4326" minx="12.806500" miny="77.581010" maxx="13.001472" maxy="77.695882"/>
+<BoundingBox CRS="EPSG:3857" minx="8636278.523910" miny="1437633.923252" maxx="8649066.055934" maxy="1459900.470306"/>
+<BoundingBox CRS="EPSG:102100" minx="8636278.523910" miny="1437633.923252" maxx="8649066.055934" maxy="1459900.470306"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Other Labs]]></Title>
+          <LegendURL width="18" height="21">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=66" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>67</Name>
+        <Title><![CDATA[District Surveillance Unit Labs]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.117636</westBoundLongitude><eastBoundLongitude>77.504682</eastBoundLongitude><southBoundLatitude>12.305134</southBoundLatitude><northBoundLatitude>17.931200</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.117636" miny="12.305134" maxx="77.504682" maxy="17.931200"/>
+<BoundingBox CRS="EPSG:4326" minx="12.305134" miny="74.117636" maxx="17.931200" maxy="77.504682"/>
+<BoundingBox CRS="EPSG:3857" minx="8250737.445567" miny="1380454.491015" maxx="8627781.708704" maxy="2029497.201207"/>
+<BoundingBox CRS="EPSG:102100" minx="8250737.445567" miny="1380454.491015" maxx="8627781.708704" maxy="2029497.201207"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[District Surveillance Unit Labs]]></Title>
+          <LegendURL width="18" height="21">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=67" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>68</Name>
+        <Title><![CDATA[Referral Labs ]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.505965</westBoundLongitude><eastBoundLongitude>77.636568</eastBoundLongitude><southBoundLatitude>12.308801</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.505965" miny="12.308801" maxx="77.636568" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="12.308801" miny="74.505965" maxx="17.934566" maxy="77.636568"/>
+<BoundingBox CRS="EPSG:3857" minx="8293966.096039" miny="1380872.252132" maxx="8642463.252198" maxy="2029891.057255"/>
+<BoundingBox CRS="EPSG:102100" minx="8293966.096039" miny="1380872.252132" maxx="8642463.252198" maxy="2029891.057255"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Referral Labs ]]></Title>
+          <LegendURL width="18" height="21">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=68" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>69</Name>
+        <Title><![CDATA[Apex Labs ]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.784917</westBoundLongitude><eastBoundLongitude>77.602292</eastBoundLongitude><southBoundLatitude>12.940771</southBoundLatitude><northBoundLatitude>13.354786</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.784917" miny="12.940771" maxx="77.602292" maxy="13.354786"/>
+<BoundingBox CRS="EPSG:4326" minx="12.940771" miny="74.784917" maxx="13.354786" maxy="77.602292"/>
+<BoundingBox CRS="EPSG:3857" minx="8325018.841971" miny="1452966.313890" maxx="8638647.630362" maxy="1500294.970245"/>
+<BoundingBox CRS="EPSG:102100" minx="8325018.841971" miny="1452966.313890" maxx="8638647.630362" maxy="1500294.970245"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Apex Labs ]]></Title>
+          <LegendURL width="18" height="21">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=69" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>70</Name>
+        <Title><![CDATA[District Public Health Laboratories]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.737358</westBoundLongitude><eastBoundLongitude>78.196888</eastBoundLongitude><southBoundLatitude>11.916207</southBoundLatitude><northBoundLatitude>17.337664</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.737358" miny="11.916207" maxx="78.196888" maxy="17.337664"/>
+<BoundingBox CRS="EPSG:4326" minx="11.916207" miny="74.737358" maxx="17.337664" maxy="78.196888"/>
+<BoundingBox CRS="EPSG:3857" minx="8319724.630266" miny="1336173.733920" maxx="8704837.700013" maxy="1960166.793265"/>
+<BoundingBox CRS="EPSG:102100" minx="8319724.630266" miny="1336173.733920" maxx="8704837.700013" maxy="1960166.793265"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[District Public Health Laboratories]]></Title>
+          <LegendURL width="19" height="23">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=70" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>71</Name>
+        <Title><![CDATA[Immunisation Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.081759</westBoundLongitude><eastBoundLongitude>78.674250</eastBoundLongitude><southBoundLatitude>11.615681</southBoundLatitude><northBoundLatitude>18.483493</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.081759" miny="11.615681" maxx="78.674250" maxy="18.483493"/>
+<BoundingBox CRS="EPSG:4326" minx="11.615681" miny="74.081759" maxx="18.483493" maxy="78.674250"/>
+<BoundingBox CRS="EPSG:3857" minx="8246743.702166" miny="1302001.268325" maxx="8757977.400318" maxy="2094218.943204"/>
+<BoundingBox CRS="EPSG:102100" minx="8246743.702166" miny="1302001.268325" maxx="8757977.400318" maxy="2094218.943204"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Immunisation Centre]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=71" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>72</Name>
+        <Title><![CDATA[Special New Born Care Unit]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115258</westBoundLongitude><eastBoundLongitude>78.207407</eastBoundLongitude><southBoundLatitude>11.916207</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115258" miny="11.916207" maxx="78.207407" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.916207" miny="74.115258" maxx="17.934566" maxy="78.207407"/>
+<BoundingBox CRS="EPSG:3857" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+<BoundingBox CRS="EPSG:102100" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Special New Born Care Unit]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=72" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>73</Name>
+        <Title><![CDATA[Scanning Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.114352</westBoundLongitude><eastBoundLongitude>78.482106</eastBoundLongitude><southBoundLatitude>11.791531</southBoundLatitude><northBoundLatitude>18.115853</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.114352" miny="11.791531" maxx="78.482106" maxy="18.115853"/>
+<BoundingBox CRS="EPSG:4326" minx="11.791531" miny="74.114352" maxx="18.115853" maxy="78.482106"/>
+<BoundingBox CRS="EPSG:3857" minx="8250371.968391" miny="1321992.408446" maxx="8736588.126786" maxy="2051113.348845"/>
+<BoundingBox CRS="EPSG:102100" minx="8250371.968391" miny="1321992.408446" maxx="8736588.126786" maxy="2051113.348845"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Scanning Centre]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=73" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>74</Name>
+        <Title><![CDATA[General Nursing And Midwifery Training Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115258</westBoundLongitude><eastBoundLongitude>77.628506</eastBoundLongitude><southBoundLatitude>11.921885</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115258" miny="11.921885" maxx="77.628506" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.921885" miny="74.115258" maxx="17.934566" maxy="77.628506"/>
+<BoundingBox CRS="EPSG:3857" minx="8250472.794010" miny="1336819.710897" maxx="8641565.796401" maxy="2029891.056892"/>
+<BoundingBox CRS="EPSG:102100" minx="8250472.794010" miny="1336819.710897" maxx="8641565.796401" maxy="2029891.056892"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[General Nursing And Midwifery Training Centre]]></Title>
+          <LegendURL width="19" height="19">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=74" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>75</Name>
+        <Title><![CDATA[Health Wellness Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>75.687001</westBoundLongitude><eastBoundLongitude>77.676525</eastBoundLongitude><southBoundLatitude>12.125798</southBoundLatitude><northBoundLatitude>18.058031</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="75.687001" miny="12.125798" maxx="77.676525" maxy="18.058031"/>
+<BoundingBox CRS="EPSG:4326" minx="12.125798" miny="75.687001" maxx="18.058031" maxy="77.676525"/>
+<BoundingBox CRS="EPSG:3857" minx="8425438.427056" miny="1360028.387966" maxx="8646911.224592" maxy="2044342.071652"/>
+<BoundingBox CRS="EPSG:102100" minx="8425438.427056" miny="1360028.387966" maxx="8646911.224592" maxy="2044342.071652"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Health Wellness Center]]></Title>
+          <LegendURL width="19" height="19">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=75" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>76</Name>
+        <Title><![CDATA[Lady Health Visitor Training Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.506666</westBoundLongitude><eastBoundLongitude>77.619880</eastBoundLongitude><southBoundLatitude>12.848506</southBoundLatitude><northBoundLatitude>17.337664</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.506666" miny="12.848506" maxx="77.619880" maxy="17.337664"/>
+<BoundingBox CRS="EPSG:4326" minx="12.848506" miny="74.506666" maxx="17.337664" maxy="77.619880"/>
+<BoundingBox CRS="EPSG:3857" minx="8294044.133534" miny="1442429.750586" maxx="8640605.508071" maxy="1960166.793707"/>
+<BoundingBox CRS="EPSG:102100" minx="8294044.133534" miny="1442429.750586" maxx="8640605.508071" maxy="1960166.793707"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Lady Health Visitor Training Centre]]></Title>
+          <LegendURL width="19" height="19">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=76" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>77</Name>
+        <Title><![CDATA[Auxiliary Nurse Midwife Training Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.508000</westBoundLongitude><eastBoundLongitude>78.188259</eastBoundLongitude><southBoundLatitude>12.300820</southBoundLatitude><northBoundLatitude>16.829664</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.508000" miny="12.300820" maxx="78.188259" maxy="16.829664"/>
+<BoundingBox CRS="EPSG:4326" minx="12.300820" miny="74.508000" maxx="16.829664" maxy="78.188259"/>
+<BoundingBox CRS="EPSG:3857" minx="8294192.652878" miny="1379962.894117" maxx="8703877.210218" maxy="1901005.930553"/>
+<BoundingBox CRS="EPSG:102100" minx="8294192.652878" miny="1379962.894117" maxx="8703877.210218" maxy="1901005.930553"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Auxiliary Nurse Midwife Training Centre]]></Title>
+          <LegendURL width="19" height="19">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=77" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>78</Name>
+        <Title><![CDATA[Regional Health and Family Welfare Training Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>75.131930</westBoundLongitude><eastBoundLongitude>77.617974</eastBoundLongitude><southBoundLatitude>12.342355</southBoundLatitude><northBoundLatitude>17.337279</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="75.131930" miny="12.342355" maxx="77.617974" maxy="17.337279"/>
+<BoundingBox CRS="EPSG:4326" minx="12.342355" miny="75.131930" maxx="17.337279" maxy="77.617974"/>
+<BoundingBox CRS="EPSG:3857" minx="8363648.196335" miny="1384695.643628" maxx="8640393.337125" maxy="1960121.877634"/>
+<BoundingBox CRS="EPSG:102100" minx="8363648.196335" miny="1384695.643628" maxx="8640393.337125" maxy="1960121.877634"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Regional Health and Family Welfare Training Centre]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=78" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>79</Name>
+        <Title><![CDATA[District Training Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.507174</westBoundLongitude><eastBoundLongitude>78.244156</eastBoundLongitude><southBoundLatitude>12.194013</southBoundLatitude><northBoundLatitude>17.961009</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.507174" miny="12.194013" maxx="78.244156" maxy="17.961009"/>
+<BoundingBox CRS="EPSG:4326" minx="12.194013" miny="74.507174" maxx="17.961009" maxy="78.244156"/>
+<BoundingBox CRS="EPSG:3857" minx="8294100.718377" miny="1367796.311237" maxx="8710099.646065" maxy="2032985.175878"/>
+<BoundingBox CRS="EPSG:102100" minx="8294100.718377" miny="1367796.311237" maxx="8710099.646065" maxy="2032985.175878"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[District Training Centre]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=79" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>80</Name>
+        <Title><![CDATA[Trauma Centre]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.511302</westBoundLongitude><eastBoundLongitude>77.758908</eastBoundLongitude><southBoundLatitude>12.924978</southBoundLatitude><northBoundLatitude>15.873915</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.511302" miny="12.924978" maxx="77.758908" maxy="15.873915"/>
+<BoundingBox CRS="EPSG:4326" minx="12.924978" miny="74.511302" maxx="15.873915" maxy="77.758908"/>
+<BoundingBox CRS="EPSG:3857" minx="8294560.217779" miny="1451162.524733" maxx="8656082.045108" maxy="1790126.011748"/>
+<BoundingBox CRS="EPSG:102100" minx="8294560.217779" miny="1451162.524733" maxx="8656082.045108" maxy="1790126.011748"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Trauma Centre]]></Title>
+          <LegendURL width="19" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=80" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>81</Name>
+        <Title><![CDATA[State Institute of Health and Family Welfare]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>77.565092</westBoundLongitude><eastBoundLongitude>77.565092</eastBoundLongitude><southBoundLatitude>12.973116</southBoundLatitude><northBoundLatitude>12.973116</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="77.565092" miny="12.973116" maxx="77.565092" maxy="12.973116"/>
+<BoundingBox CRS="EPSG:4326" minx="12.973116" miny="77.565092" maxx="12.973116" maxy="77.565092"/>
+<BoundingBox CRS="EPSG:3857" minx="8634506.561453" miny="1456661.033325" maxx="8634506.561453" maxy="1456661.033325"/>
+<BoundingBox CRS="EPSG:102100" minx="8634506.561453" miny="1456661.033325" maxx="8634506.561453" maxy="1456661.033325"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[State Institute of Health and Family Welfare]]></Title>
+          <LegendURL width="25" height="25">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=81" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>82</Name>
+        <Title><![CDATA[Bike Ambulance Location]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.493796</westBoundLongitude><eastBoundLongitude>78.191495</eastBoundLongitude><southBoundLatitude>12.282946</southBoundLatitude><northBoundLatitude>17.338135</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.493796" miny="12.282946" maxx="78.191495" maxy="17.338135"/>
+<BoundingBox CRS="EPSG:4326" minx="12.282946" miny="74.493796" maxx="17.338135" maxy="78.191495"/>
+<BoundingBox CRS="EPSG:3857" minx="8292611.416668" miny="1377926.507213" maxx="8704237.352611" maxy="1960221.671946"/>
+<BoundingBox CRS="EPSG:102100" minx="8292611.416668" miny="1377926.507213" maxx="8704237.352611" maxy="1960221.671946"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Bike Ambulance Location]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=82" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>83</Name>
+        <Title><![CDATA[Arogya Kavacha Ambulance]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.125630</westBoundLongitude><eastBoundLongitude>78.604904</eastBoundLongitude><southBoundLatitude>11.759634</southBoundLatitude><northBoundLatitude>18.386207</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.125630" miny="11.759634" maxx="78.604904" maxy="18.386207"/>
+<BoundingBox CRS="EPSG:4326" minx="11.759634" miny="74.125630" maxx="18.386207" maxy="78.604904"/>
+<BoundingBox CRS="EPSG:3857" minx="8251627.399897" miny="1318365.266180" maxx="8750257.890412" maxy="2082803.345103"/>
+<BoundingBox CRS="EPSG:102100" minx="8251627.399897" miny="1318365.266180" maxx="8750257.890412" maxy="2082803.345103"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Arogya Kavacha Ambulance]]></Title>
+          <LegendURL width="25" height="24">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=83" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>84</Name>
+        <Title><![CDATA[Nagu Magu Ambulance Location]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.113593</westBoundLongitude><eastBoundLongitude>78.477809</eastBoundLongitude><southBoundLatitude>11.790222</southBoundLatitude><northBoundLatitude>18.266230</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.113593" miny="11.790222" maxx="78.477809" maxy="18.266230"/>
+<BoundingBox CRS="EPSG:4326" minx="11.790222" miny="74.113593" maxx="18.266230" maxy="78.477809"/>
+<BoundingBox CRS="EPSG:3857" minx="8250287.429651" miny="1321843.521312" maxx="8736109.758269" maxy="2068733.926637"/>
+<BoundingBox CRS="EPSG:102100" minx="8250287.429651" miny="1321843.521312" maxx="8736109.758269" maxy="2068733.926637"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Nagu Magu Ambulance Location]]></Title>
+          <LegendURL width="20" height="19">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=84" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>85</Name>
+        <Title><![CDATA[State Ambulance Location]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.112987</westBoundLongitude><eastBoundLongitude>78.480183</eastBoundLongitude><southBoundLatitude>11.728935</southBoundLatitude><northBoundLatitude>18.385269</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.112987" miny="11.728935" maxx="78.480183" maxy="18.385269"/>
+<BoundingBox CRS="EPSG:4326" minx="11.728935" miny="74.112987" maxx="18.385269" maxy="78.480183"/>
+<BoundingBox CRS="EPSG:3857" minx="8250219.924782" miny="1314874.806531" maxx="8736374.004438" maxy="2082693.300887"/>
+<BoundingBox CRS="EPSG:102100" minx="8250219.924782" miny="1314874.806531" maxx="8736374.004438" maxy="2082693.300887"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[State Ambulance Location]]></Title>
+          <LegendURL width="20" height="19">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=85" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>86</Name>
+        <Title><![CDATA[Goverment Hospitals Under Construction]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.112710</westBoundLongitude><eastBoundLongitude>78.655172</eastBoundLongitude><southBoundLatitude>11.632661</southBoundLatitude><northBoundLatitude>18.439337</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.112710" miny="11.632661" maxx="78.655172" maxy="18.439337"/>
+<BoundingBox CRS="EPSG:4326" minx="11.632661" miny="74.112710" maxx="18.439337" maxy="78.655172"/>
+<BoundingBox CRS="EPSG:3857" minx="8250189.093219" miny="1303931.014271" maxx="8755853.710199" maxy="2089036.842843"/>
+<BoundingBox CRS="EPSG:102100" minx="8250189.093219" miny="1303931.014271" maxx="8755853.710199" maxy="2089036.842843"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Goverment Hospitals Under Construction]]></Title>
+          <LegendURL width="19" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=86" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>87</Name>
+        <Title><![CDATA[Sub Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.095694</westBoundLongitude><eastBoundLongitude>78.655275</eastBoundLongitude><southBoundLatitude>11.623072</southBoundLatitude><northBoundLatitude>18.439337</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.095694" miny="11.623072" maxx="78.655275" maxy="18.439337"/>
+<BoundingBox CRS="EPSG:4326" minx="11.623072" miny="74.095694" maxx="18.439337" maxy="78.655275"/>
+<BoundingBox CRS="EPSG:3857" minx="8248294.930390" miny="1302841.250308" maxx="8755865.123055" maxy="2089036.842944"/>
+<BoundingBox CRS="EPSG:102100" minx="8248294.930390" miny="1302841.250308" maxx="8755865.123055" maxy="2089036.842944"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Sub Center]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=87" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>88</Name>
+        <Title><![CDATA[Primary Health Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.096058</westBoundLongitude><eastBoundLongitude>78.654034</eastBoundLongitude><southBoundLatitude>11.632661</southBoundLatitude><northBoundLatitude>18.385269</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.096058" miny="11.632661" maxx="78.654034" maxy="18.385269"/>
+<BoundingBox CRS="EPSG:4326" minx="11.632661" miny="74.096058" maxx="18.385269" maxy="78.654034"/>
+<BoundingBox CRS="EPSG:3857" minx="8248335.471223" miny="1303931.014271" maxx="8755727.024203" maxy="2082693.300862"/>
+<BoundingBox CRS="EPSG:102100" minx="8248335.471223" miny="1303931.014271" maxx="8755727.024203" maxy="2082693.300862"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Primary Health Center]]></Title>
+          <LegendURL width="90" height="54">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=88" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>89</Name>
+        <Title><![CDATA[Community Health Center]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.377268</westBoundLongitude><eastBoundLongitude>78.412093</eastBoundLongitude><southBoundLatitude>11.879560</southBoundLatitude><northBoundLatitude>18.249726</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.377268" miny="11.879560" maxx="78.412093" maxy="18.249726"/>
+<BoundingBox CRS="EPSG:4326" minx="11.879560" miny="74.377268" maxx="18.249726" maxy="78.412093"/>
+<BoundingBox CRS="EPSG:3857" minx="8279639.571551" miny="1332004.659416" maxx="8728794.245821" maxy="2066799.304288"/>
+<BoundingBox CRS="EPSG:102100" minx="8279639.571551" miny="1332004.659416" maxx="8728794.245821" maxy="2066799.304288"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Community Health Center]]></Title>
+          <LegendURL width="90" height="54">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=89" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>90</Name>
+        <Title><![CDATA[Taluk Hospital]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.292088</westBoundLongitude><eastBoundLongitude>78.477809</eastBoundLongitude><southBoundLatitude>11.790222</southBoundLatitude><northBoundLatitude>18.266230</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.292088" miny="11.790222" maxx="78.477809" maxy="18.266230"/>
+<BoundingBox CRS="EPSG:4326" minx="11.790222" miny="74.292088" maxx="18.266230" maxy="78.477809"/>
+<BoundingBox CRS="EPSG:3857" minx="8270157.379608" miny="1321843.521312" maxx="8736109.758269" maxy="2068733.926580"/>
+<BoundingBox CRS="EPSG:102100" minx="8270157.379608" miny="1321843.521312" maxx="8736109.758269" maxy="2068733.926580"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[Taluk Hospital]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=90" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>91</Name>
+        <Title><![CDATA[District Hospital]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.115258</westBoundLongitude><eastBoundLongitude>78.207407</eastBoundLongitude><southBoundLatitude>11.916207</southBoundLatitude><northBoundLatitude>17.934566</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.115258" miny="11.916207" maxx="78.207407" maxy="17.934566"/>
+<BoundingBox CRS="EPSG:4326" minx="11.916207" miny="74.115258" maxx="17.934566" maxy="78.207407"/>
+<BoundingBox CRS="EPSG:3857" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+<BoundingBox CRS="EPSG:102100" minx="8250472.794010" miny="1336173.733920" maxx="8706008.681283" maxy="2029891.056925"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[District Hospital]]></Title>
+          <LegendURL width="19" height="19">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=91" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1">
+        <Name>92</Name>
+        <Title><![CDATA[District Boundaries]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+<CRS>CRS:84</CRS>
+<CRS>EPSG:4326</CRS>
+<CRS>EPSG:3857</CRS>
+ <!-- alias 3857 -->
+<CRS>EPSG:102100</CRS>
+<EX_GeographicBoundingBox><westBoundLongitude>74.068144</westBoundLongitude><eastBoundLongitude>78.680838</eastBoundLongitude><southBoundLatitude>11.578881</southBoundLatitude><northBoundLatitude>18.491288</northBoundLatitude></EX_GeographicBoundingBox>
+<BoundingBox CRS="CRS:84" minx="74.068144" miny="11.578881" maxx="78.680838" maxy="18.491288"/>
+<BoundingBox CRS="EPSG:4326" minx="11.578881" miny="74.068144" maxx="18.491288" maxy="78.680838"/>
+<BoundingBox CRS="EPSG:3857" minx="8245228.087723" miny="1297819.337299" maxx="8758710.793974" maxy="2095133.846150"/>
+<BoundingBox CRS="EPSG:102100" minx="8245228.087723" miny="1297819.337299" maxx="8758710.793974" maxy="2095133.846150"/>
+        <Style>
+          <Name>default</Name>
+          <Title><![CDATA[District Boundaries]]></Title>
+          <LegendURL width="18" height="18">
+            <Format>image/png</Format>
+            <OnlineResource xlink:href="https://kgis.ksrsac.in/kgismaps1/services/Health/Health/MapServer/WMSServer?request=GetLegendGraphic%26version=1.3.0%26format=image/png%26layer=92" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" />
+          </LegendURL>
+        </Style>
+      </Layer>
+      </Layer>
+    </Layer>
+  </Capability>
+</WMS_Capabilities>
